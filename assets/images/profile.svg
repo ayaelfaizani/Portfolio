@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="500" viewBox="0 0 400 500">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#B4CDED"/>
+      <stop offset="100%" style="stop-color:#F0F4EF"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="500" fill="url(#bg)"/>
+  <text x="200" y="255" text-anchor="middle" fill="#344966" font-family="Georgia, serif" font-size="108" font-weight="700">EA</text>
+  <text x="200" y="310" text-anchor="middle" fill="#0D1821" font-family="sans-serif" font-size="13" letter-spacing="5" font-weight="600">EL FAIZANI AYA</text>
+</svg>

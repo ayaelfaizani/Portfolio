@@ -1,0 +1,6 @@
+Place your diploma and certificate PDF files here:
+- diploma-marketing.pdf
+- diploma-webdev.pdf
+- bac-sciences.pdf
+
+Update file paths in js/script.js → content.certifications

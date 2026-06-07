@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="500" viewBox="0 0 400 500">
+  <rect width="400" height="500" fill="#344966"/>
+  <rect x="30" y="30" width="340" height="440" rx="8" fill="#0D1821" stroke="#B4CDED" stroke-width="1"/>
+  <text x="200" y="260" text-anchor="middle" fill="#BFCC94" font-family="sans-serif" font-size="16">Web Design</text>
+</svg>
